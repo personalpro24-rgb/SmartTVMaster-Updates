@@ -1,0 +1,8 @@
+{
+  "package": "ru.yuriy.carboostmobile.diagnostic",
+  "versionCode": 50,
+  "versionName": "5.0",
+  "size": 205227,
+  "sha256": "822ff9c961d585da0108075dcdd44b5c462e18afd3e5e6d7656f7603740037e9",
+  "notes": "Автообновление из GitHub, диагностика ввода адреса, поиск и расчёт маршрутов. Основные инструменты CarBoost сохранены."
+}
